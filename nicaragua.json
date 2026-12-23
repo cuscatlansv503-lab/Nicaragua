@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "ent chanel",
+    "file": "https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8",
+    "image": "https://www.chiletvapp.com/panel/uploads/tv_6af63aa32994e.png"
+  },
+  {
+    "id": "viva",
+    "title": "Viva",
+    "file": "https://cdn.vivamediosni.com/master_viva.m3u8",
+    "image": "/assets/channels/viva.webp"
+  },
+  {
+    "id": "campeones",
+    "title": "Campeones",
+    "file": "https://cdn.vivamediosni.com/master_campeones.m3u8",
+    "image": "/assets/channels/campeones.webp"
+  },
+  {
+    "id": "telestereo",
+    "title": "Telestereo",
+    "file": "https://cdn.vivamediosni.com/master_telestereo.m3u8",
+    "image": "/assets/channels/telestereo.webp"
+  },
+  {
+    "id": "nicarao",
+    "title": "Nicarao",
+    "file": "https://cdn.vivamediosni.com/master_nicarao.m3u8",
+    "image": "/assets/channels/nicarao.webp"
+  },
+  {
+    "id": "juventud",
+    "title": "Radio Juventud",
+    "file": "https://cdn.vivamediosni.com/master_radio.m3u8",
+    "image": "/assets/channels/juventud.webp"
+  }
+]
