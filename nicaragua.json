@@ -18,16 +18,16 @@
     "image": "/"
   },
   {
-    "id": "telestereo",
-    "title": "Telestereo",
-    "file": "https://cdn.vivamediosni.com/master_telestereo.m3u8",
-    "image": "/assets/channels/telestereo.webp"
+    "id": "4",
+    "title": "canal 10 nica",
+    "file": "https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8",
+    "image": ""
   },
   {
-    "id": "nicarao",
-    "title": "Nicarao",
-    "file": "https://cdn.vivamediosni.com/master_nicarao.m3u8",
-    "image": "/assets/channels/nicarao.webp"
+    "id": "5",
+    "title": "Tn8",
+    "file": "https://streamingcws30.com/tn8/videotn8/playlist.m3u8",
+    "image": ""
   },
   {
     "id": "juventud",
