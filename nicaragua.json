@@ -30,9 +30,9 @@
     "image": ""
   },
   {
-    "id": "juventud",
-    "title": "Radio Juventud",
-    "file": "https://cdn.vivamediosni.com/master_radio.m3u8",
-    "image": "/assets/channels/juventud.webp"
+    "id": "6",
+    "title": "Canal 13 nica",
+    "file": "http://186.33.0.57:8000/play/a02l/index.m3u8",
+    "image": "/"
   }
 ]
